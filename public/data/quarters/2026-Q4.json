@@ -1,10 +1,10 @@
 {
   "quarterId": "2026-Q4",
   "label": "Q4 2026",
-  "asOfDate": "2026-12-24",
-  "horizonLabel": "2027–2031 (3–5 Year Horizon)",
+  "asOfDate": "2026-12-26",
+  "horizonLabel": "2027\u20132031 (3\u20135 Year Horizon)",
   "macroThesisTitle": "From AI Training Buildout to Inference Scale, Custom Silicon & Physical World AI",
-  "macroThesisSummary": "Entering 2027, global hyperscaler AI capex is crossing $1T+ annually while market volatility has created steep valuation dislocations across the highest-moat compounders. Over the next 3–5 years, value accrues to four structural bottlenecks: (1) full-stack compute & custom inference silicon, (2) sovereign foundry & silicon-to-systems EDA tollbooths, (3) high-speed rack/optical connectivity, and (4) AI-native distribution in consumer platforms, LatAm digital finance, physical industrial operations, and orbital infrastructure.",
+  "macroThesisSummary": "Entering 2027, global hyperscaler AI capex is crossing $1T+ annually while market volatility has created steep valuation dislocations across the highest-moat compounders. Over the next 3\u20135 years, value accrues to four structural bottlenecks: (1) full-stack compute & custom inference silicon, (2) sovereign foundry & silicon-to-systems EDA tollbooths, (3) high-speed rack/optical connectivity, and (4) AI-native distribution in consumer platforms, LatAm digital finance, physical industrial operations, and orbital infrastructure.",
   "earningsWindowSummary": "Reviewed Q3/Q4 2026 earnings calls through Dec 24, 2026 across all 10 portfolio holdings and 5 Watchlist contenders, cross-checked against SEC EDGAR XBRL fundamentals, Wall Street consensus targets, and Paper Trail Elite-50 13F institutional flows.",
   "methodologyNote": "Each position is scored out of 100 across 6 conviction pillars (Moat, Leadership, TAM Expansion, Revenue Durability, Valuation Asymmetry, Institutional Flow). Portfolio weights are conviction- and risk-adjusted across Core Anchors (52%), Structural Monopolies (27%), and Asymmetric Multi-Baggers (21%).",
   "dataSources": [
@@ -58,9 +58,9 @@
         "analystConsensus": "Strong Buy"
       },
       "oneLiner": "Full-stack AI compute monopoly trading at ~11x forward earnings with >$500B revenue run-rate and Physical AI optionality.",
-      "whyItDeservesSpot": "A rare mega-cap dislocation: NVIDIA is guiding $130B in Q4 FY27 revenue (>$500B annualized) with 66% operating margins, yet trades 41% below its 52-week high at ~11x forward earnings on custom-ASIC and China export fears that are already zeroed out in guidance. Over 2027–2031, Vera Rubin rack-scale systems, sovereign AI clouds, and Omniverse/Isaac Physical AI robotics expand its TAM far beyond hyperscaler training.",
+      "whyItDeservesSpot": "A rare mega-cap dislocation: NVIDIA is guiding $130B in Q4 FY27 revenue (>$500B annualized) with 66% operating margins, yet trades 41% below its 52-week high at ~11x forward earnings on custom-ASIC and China export fears that are already zeroed out in guidance. Over 2027\u20132031, Vera Rubin rack-scale systems, sovereign AI clouds, and Omniverse/Isaac Physical AI robotics expand its TAM far beyond hyperscaler training.",
       "secularTailwind": "Transition from generative chatbots to reasoning inference factories, sovereign AI infrastructure, and autonomous physical robotics.",
-      "moatDetails": "CUDA software ecosystem (5M+ developers), NVLink/Spectrum-X proprietary rack-scale networking, annual cadence (Blackwell → Vera Rubin → Feynman), and full-stack Omniverse/Cosmos simulation libraries.",
+      "moatDetails": "CUDA software ecosystem (5M+ developers), NVLink/Spectrum-X proprietary rack-scale networking, annual cadence (Blackwell \u2192 Vera Rubin \u2192 Feynman), and full-stack Omniverse/Cosmos simulation libraries.",
       "competitionLandscape": "Broadcom/Marvell custom ASICs capture targeted hyperscaler inference workloads, and AMD MI-series competes on price/perf, but neither matches NVIDIA's general-purpose software stack, rack-level networking integration, or sovereign/enterprise distribution.",
       "tamAnalysis": "Data center accelerated compute ($1T+ installed base upgrade), sovereign national AI infrastructure, and Physical AI (autonomous vehicles, industrial robotics, digital twins) pushing addressable TAM past $1.5T by 2030.",
       "leadership": {
@@ -80,7 +80,7 @@
           "Operating margin held at 66.1% with 41.1% FCF margin ($148B+ TTM FCF)",
           "China Data Center H200 revenue fully de-risked to $0 in Q4 outlook"
         ],
-        "guidanceShift": "Raised — Q4 revenue midpoint of $130B crushed street expectations despite November 2026 export curbs.",
+        "guidanceShift": "Raised \u2014 Q4 revenue midpoint of $130B crushed street expectations despite November 2026 export curbs.",
         "thesisBreakers": [
           "Sustained gross margin compression below 68% signaling ASIC commoditization",
           "Hyperscaler capex contraction lasting >2 consecutive quarters without enterprise/sovereign offset",
@@ -140,7 +140,7 @@
         "analystConsensus": "Strong Buy (44 Analysts)"
       },
       "oneLiner": "The undisputed co-design partner for hyperscaler custom AI silicon (XPUs) + Ethernet networking + VMware cash engine.",
-      "whyItDeservesSpot": "As frontier AI shifts toward inference at planet scale, every major hyperscaler (Google, Meta, OpenAI, ByteDance, and reportedly SpaceX) is building custom ASICs to optimize cost-per-token—and Broadcom dominates high-end XPU co-design with 70%+ share. Named #1 2027 semiconductor pick by both JPMorgan and Bank of America in December 2026, Broadcom pairs explosive custom silicon growth ($26B AI chip revenue expected in Q1 FY27 alone) with ultra-sticky VMware infrastructure software.",
+      "whyItDeservesSpot": "As frontier AI shifts toward inference at planet scale, every major hyperscaler (Google, Meta, OpenAI, ByteDance, and reportedly SpaceX) is building custom ASICs to optimize cost-per-token\u2014and Broadcom dominates high-end XPU co-design with 70%+ share. Named #1 2027 semiconductor pick by both JPMorgan and Bank of America in December 2026, Broadcom pairs explosive custom silicon growth ($26B AI chip revenue expected in Q1 FY27 alone) with ultra-sticky VMware infrastructure software.",
       "secularTailwind": "Structural shift from off-the-shelf GPUs to bespoke hyperscaler inference XPUs and open Ethernet scale-out fabrics.",
       "moatDetails": "Industry-leading SerDes, 3.5D packaging IP, Tomahawk/Jericho Ethernet switching dominance, multi-year customer silicon roadmaps, and 42.5% FCF margin backed by VMware recurring subscriptions.",
       "competitionLandscape": "Marvell is a credible #2 in custom ASICs and optical DSPs, while NVIDIA defends with NVLink/CUDA. Broadcom's unmatched IP library and multi-trillion-parameter hyperscaler relationships lock in multi-generation wins.",
@@ -162,7 +162,7 @@
           "Q1 FY27 AI semiconductor revenue projected at $26B (67% of total revenue)",
           "44 Wall Street analysts at Strong Buy with mean 12M target of $494.63 (high $690)"
         ],
-        "guidanceShift": "Significantly Raised — multiple new frontier XPU customers entering volume production in FY27–FY28.",
+        "guidanceShift": "Significantly Raised \u2014 multiple new frontier XPU customers entering volume production in FY27\u2013FY28.",
         "thesisBreakers": [
           "Loss of a top-2 hyperscaler custom XPU generation (Google TPU or Meta MTIA) to an in-house design team",
           "Hock Tan succession transition without clear operational continuity",
@@ -222,7 +222,7 @@
         "analystConsensus": "Strong Buy"
       },
       "oneLiner": "The irreplaceable physical tollbooth on 100% of frontier AI GPUs, custom ASICs, and edge silicon at ~15.8x forward P/E.",
-      "whyItDeservesSpot": "Whether NVIDIA, Broadcom, Apple, AMD, or Marvell wins the silicon architecture race, every single leading-edge chip is etched and CoWoS-packaged by TSMC. November 2026 monthly revenue jumped +63.5% YoY and Q4 2026 guidance reached $52.3B–$54.3B, yet shares pulled back 28% from their 52-week high to just 15.8x forward earnings. Geographic diversification via Arizona, Texas 2nm, Japan, and Germany fabs steadily compresses its geopolitical valuation discount through 2030.",
+      "whyItDeservesSpot": "Whether NVIDIA, Broadcom, Apple, AMD, or Marvell wins the silicon architecture race, every single leading-edge chip is etched and CoWoS-packaged by TSMC. November 2026 monthly revenue jumped +63.5% YoY and Q4 2026 guidance reached $52.3B\u2013$54.3B, yet shares pulled back 28% from their 52-week high to just 15.8x forward earnings. Geographic diversification via Arizona, Texas 2nm, Japan, and Germany fabs steadily compresses its geopolitical valuation discount through 2030.",
       "secularTailwind": "Relentless transistor density scaling (N2, A16 backside power) and CoWoS/SoIC advanced packaging bottlenecks.",
       "moatDetails": "90%+ market share in sub-3nm foundry manufacturing; decades of accumulated yield engineering, customer design-rule lock-in, and $40B+/yr capex barrier no competitor can match profitably.",
       "competitionLandscape": "Intel Foundry and Samsung struggle with sub-3nm yields and customer trust; TSMC's pure-play neutrality ('never compete with customers') remains structurally unassailable.",
@@ -238,13 +238,13 @@
         "quarterReported": "Q3 2026 + Nov Sales",
         "callDate": "2026-10-15",
         "verdict": "REAFFIRMED",
-        "headline": "November 2026 sales surged +63.5% YoY; Q4 2026 guided to $52.3B–$54.3B with N2 ramp ahead of schedule.",
+        "headline": "November 2026 sales surged +63.5% YoY; Q4 2026 guided to $52.3B\u2013$54.3B with N2 ramp ahead of schedule.",
         "keyMetrics": [
           "Full-year 2026 USD revenue growth tracking ~44% YoY; Q3 EPS $4.54 beat consensus",
           "Apple, AMD, Broadcom, and Qualcomm backing U.S. 2nm Texas/Arizona expansion",
           "Operating margin at 45.7% with pricing power across N3/N2 wafers and CoWoS"
         ],
-        "guidanceShift": "Raised — strong N2 tape-out demand and wafer price increases locked in for 2027.",
+        "guidanceShift": "Raised \u2014 strong N2 tape-out demand and wafer price increases locked in for 2027.",
         "thesisBreakers": [
           "Escalating Taiwan Strait military blockade or severe export restrictions halting leading-edge shipments",
           "Intel 14A or Samsung 2nm achieving yield parity and winning flagship Apple/NVIDIA wafers",
@@ -304,7 +304,7 @@
         "analystConsensus": "Strong Buy (JPM Focus List)"
       },
       "oneLiner": "Unrivaled 3.3B+ daily consumer graph monetizing AI ads, WhatsApp commerce agents, and Ray-Ban/Orion AR wearables at <20x fwd P/E.",
-      "whyItDeservesSpot": "Meta is proving the clearest direct ROI on AI infrastructure spend in Big Tech—accelerating $242B in TTM revenue by +27.5% YoY via AI ranking and automated Advantage+ ad creative while trading at just ~19.6x 2027E earnings. Over 2027–2031, autonomous WhatsApp Business AI agents unlock a massive SMB software/commerce fee pool, while Ray-Ban Meta and Orion AR glasses give Meta pole position in the post-smartphone personal AI hardware platform.",
+      "whyItDeservesSpot": "Meta is proving the clearest direct ROI on AI infrastructure spend in Big Tech\u2014accelerating $242B in TTM revenue by +27.5% YoY via AI ranking and automated Advantage+ ad creative while trading at just ~19.6x 2027E earnings. Over 2027\u20132031, autonomous WhatsApp Business AI agents unlock a massive SMB software/commerce fee pool, while Ray-Ban Meta and Orion AR glasses give Meta pole position in the post-smartphone personal AI hardware platform.",
       "secularTailwind": "AI-automated digital advertising, conversational agentic commerce across emerging & developed markets, and wearable spatial AI.",
       "moatDetails": "Irreplaceable social graph (Instagram, WhatsApp, Facebook, Threads) reaching >40% of humanity daily, proprietary closed-loop conversion data, and open-weights AI ecosystem leverage.",
       "competitionLandscape": "Competes with TikTok/YouTube for attention and Apple/Google in ambient AI devices, yet Meta's direct-response ad engine and global WhatsApp messaging rail have no true peer.",
@@ -314,7 +314,7 @@
         "role": "Founder, Chairman & CEO",
         "tenureYears": 22,
         "founderLed": true,
-        "trackRecord": "Repeatedly executed existential platform pivots—desktop to mobile, feed to Stories/Reels, and now AI infrastructure & wearables—with founder-scale decisiveness."
+        "trackRecord": "Repeatedly executed existential platform pivots\u2014desktop to mobile, feed to Stories/Reels, and now AI infrastructure & wearables\u2014with founder-scale decisiveness."
       },
       "earningsAudit": {
         "quarterReported": "Q3 2026",
@@ -326,7 +326,7 @@
           "Consensus net income projected to compound from $79.3B (2026E) to $126.7B (2029E)",
           "Added to JPMorgan Analyst Focus List in Dec 2026; 32 Elite-50 funds accumulating"
         ],
-        "guidanceShift": "Reaffirmed/Raised — higher 2027 AI capex justified by measurable ad yield expansion and rising AI agent engagement.",
+        "guidanceShift": "Reaffirmed/Raised \u2014 higher 2027 AI capex justified by measurable ad yield expansion and rising AI agent engagement.",
         "thesisBreakers": [
           "Core ad revenue growth decelerating below 10% while annual capex stays >$120B (crushing ROIC)",
           "Structural youth engagement decline across Instagram & WhatsApp",
@@ -349,7 +349,7 @@
       "pillar": "Consumer & Emerging Ecosystems",
       "tier": "Structural Monopoly",
       "subSector": "LatAm E-Commerce, Logistics, Fintech & Retail Media",
-      "currentPrice": 1529.80,
+      "currentPrice": 1529.8,
       "marketCapB": 72.0,
       "weightPct": 10,
       "convictionScore": 92,
@@ -408,9 +408,9 @@
           "Valuation compressed to 2.69x P/S and 5.9x P/FCF (Rule of 40: 89.4)",
           "Credit portfolio expansion and fulfillment centers driving durable share gains"
         ],
-        "guidanceShift": "Reaffirmed — deliberate fulfillment & credit investments temporarily cap operating margin near 11% to lock in long-term dominance.",
+        "guidanceShift": "Reaffirmed \u2014 deliberate fulfillment & credit investments temporarily cap operating margin near 11% to lock in long-term dominance.",
         "thesisBreakers": [
-          "NPL (non-performing loan) spike >12% in Mercado Crédito causing severe balance-sheet write-downs",
+          "NPL (non-performing loan) spike >12% in Mercado Cr\u00e9dito causing severe balance-sheet write-downs",
           "Structural GMV share loss in Brazil or Mexico to Amazon/Temu",
           "Prolonged capital controls or severe sovereign crises simultaneously across Brazil and Mexico"
         ]
@@ -468,10 +468,10 @@
         "analystConsensus": "Strong Buy"
       },
       "oneLiner": "Custom AI silicon + optical photonics powerhouse raising FY28 revenue guidance to >$22B after announcing the Lumentum deal.",
-      "whyItDeservesSpot": "As AI clusters scale past 1 million accelerators, copper runs out of physics—optical interconnects, co-packaged optics (CPO), and custom inference silicon become the binding constraint. On its landmark Dec 1, 2026 call, Marvell announced an agreement to acquire Lumentum (vertically integrating lasers/photonics with Marvell's dominant PAM4 DSPs) and raised FY28 revenue guidance to over $22B—more than double its current $10.5B TTM base.",
+      "whyItDeservesSpot": "As AI clusters scale past 1 million accelerators, copper runs out of physics\u2014optical interconnects, co-packaged optics (CPO), and custom inference silicon become the binding constraint. On its landmark Dec 1, 2026 call, Marvell announced an agreement to acquire Lumentum (vertically integrating lasers/photonics with Marvell's dominant PAM4 DSPs) and raised FY28 revenue guidance to over $22B\u2014more than double its current $10.5B TTM base.",
       "secularTailwind": "Migration to 1.6T/3.2T optical interconnects, co-packaged optics (CPO), Scale-Up Ethernet, and multi-hyperscaler custom XPUs.",
       "moatDetails": "Dominant share in high-speed optical PAM4 DSPs (Inphi heritage), now vertically integrated with Lumentum's laser/photonics franchise, plus multi-year custom silicon ramps with AWS, Microsoft, and expanded Google warrant partnership.",
-      "competitionLandscape": "Broadcom is the primary rival in both custom ASICs and optical DSPs, but hyperscalers actively cultivate Marvell as a strategic #2 supplier—creating a high-margin duopoly across a $100B+ TAM.",
+      "competitionLandscape": "Broadcom is the primary rival in both custom ASICs and optical DSPs, but hyperscalers actively cultivate Marvell as a strategic #2 supplier\u2014creating a high-margin duopoly across a $100B+ TAM.",
       "tamAnalysis": "Data center interconnect, co-packaged optics, Ethernet scale-up switching, and hyperscaler custom silicon growing >35% annually through 2030.",
       "leadership": {
         "ceo": "Matt Murphy",
@@ -486,11 +486,11 @@
         "verdict": "HEIGHTENED",
         "headline": "Revealed agreement to acquire Lumentum & hiked FY28 revenue target to >$22B (up from $15B in March 2026).",
         "keyMetrics": [
-          "FY28 revenue guidance raised four times in 2026: $15B → $16.5B → $18B → >$22B",
+          "FY28 revenue guidance raised four times in 2026: $15B \u2192 $16.5B \u2192 $18B \u2192 >$22B",
           "Announced strategic Lumentum acquisition + full pivot to Ethernet scale-up switching",
           "Paper Trail #3 Cluster Initiation: 15 Elite-50 funds (+24 new initiations, +37 heavy adds)"
         ],
-        "guidanceShift": "Massively Raised — FY28 revenue target increased +$4B+ in a single quarter.",
+        "guidanceShift": "Massively Raised \u2014 FY28 revenue target increased +$4B+ in a single quarter.",
         "thesisBreakers": [
           "Regulatory block or integration stumble on the Lumentum acquisition",
           "Loss of flagship AWS Trainium or Microsoft Maia custom ASIC next-gen socket",
@@ -504,7 +504,7 @@
         "signalVerdict": "Cluster Accumulation",
         "tradeDeskScore": null
       },
-      "quarterChangeNote": "Climbed ▲ +1 rank (#7 → #6), weight +1% to 9%, conviction +5 to 91 after Dec 1 Q3 FY27 call unveiled Lumentum deal and >$22B FY28 revenue outlook."
+      "quarterChangeNote": "Climbed \u25b2 +1 rank (#7 \u2192 #6), weight +1% to 9%, conviction +5 to 91 after Dec 1 Q3 FY27 call unveiled Lumentum deal and >$22B FY28 revenue outlook."
     },
     {
       "rank": 7,
@@ -550,7 +550,7 @@
         "analystConsensus": "Strong Buy"
       },
       "oneLiner": "The indispensable EDA + Ansys physics simulation tollbooth with a record $14B backlog at 27.9x P/FCF.",
-      "whyItDeservesSpot": "Following the landmark Ansys merger ($3.03B FY26 revenue contribution), Synopsys owns the only unified 'silicon-to-systems' platform—required both to design every sub-2nm AI chip/custom ASIC AND to simulate the thermal, photonic, electromagnetic, and structural physics of every AI rack, EV, humanoid robot, and spacecraft. Its Dec 8, 2026 call revealed a record $14B backlog (+$3.1B QoQ) and 43.6% non-GAAP operating margins, yet shares sit 20% off highs at a compelling 27.9x P/FCF.",
+      "whyItDeservesSpot": "Following the landmark Ansys merger ($3.03B FY26 revenue contribution), Synopsys owns the only unified 'silicon-to-systems' platform\u2014required both to design every sub-2nm AI chip/custom ASIC AND to simulate the thermal, photonic, electromagnetic, and structural physics of every AI rack, EV, humanoid robot, and spacecraft. Its Dec 8, 2026 call revealed a record $14B backlog (+$3.1B QoQ) and 43.6% non-GAAP operating margins, yet shares sit 20% off highs at a compelling 27.9x P/FCF.",
       "secularTailwind": "Proliferation of custom hyperscaler silicon, 3D-IC chiplets, silicon photonics, and AI-driven physical engineering digital twins.",
       "moatDetails": "Effective global duopoly with Cadence in EDA combined with Ansys's near-monopoly in multiphysics simulation; mission-critical R&D software with near-zero churn and multi-year ratable licensing.",
       "competitionLandscape": "Cadence Design Systems is a formidable #2 in EDA and building simulation capabilities, but Synopsys + Ansys enjoys unmatched breadth across chip design, IP blocks, and industrial multiphysics.",
@@ -572,7 +572,7 @@
           "Record $14B backlog (+$3.1B sequential jump) driven by custom silicon AOIP deals",
           "Non-GAAP operating margin hit 43.6%; FCF margin 31.1%; Paper Trail #11 Tech Buy"
         ],
-        "guidanceShift": "Maintained/Conservative — FY27 guide excludes upside from newly signed AI monetization streams.",
+        "guidanceShift": "Maintained/Conservative \u2014 FY27 guide excludes upside from newly signed AI monetization streams.",
         "thesisBreakers": [
           "Loss of Design IP share to Cadence or Arm internal toolchains",
           "Severe China EDA export restrictions cutting >15% of recurring backlog without Western offset",
@@ -583,10 +583,10 @@
         "elite50Holders": 4,
         "totalHolders": 59,
         "netEstFlowM": -39.3,
-        "signalVerdict": "Paper Trail #11 GARP Buy",
+        "signalVerdict": "Consensus Exit / Trim",
         "tradeDeskScore": 67.6
       },
-      "quarterChangeNote": "Adjusted ▼ -1 rank (#6 → #7) and weight -1% to 8%; fundamentals strengthened ($14B backlog), moved purely due to Marvell's step-function FY28 upgrade."
+      "quarterChangeNote": "Adjusted \u25bc -1 rank (#6 \u2192 #7) and weight -1% to 8%; fundamentals strengthened ($14B backlog), moved purely due to Marvell's step-function FY28 upgrade."
     },
     {
       "rank": 8,
@@ -632,7 +632,7 @@
         "analystConsensus": "Strong Buy (28 Analysts)"
       },
       "oneLiner": "Hyper-growth AI rack connectivity leader (+154% Q3 rev, +173% Q4 guide, 72% GM) trading 57% below its June 2026 peak.",
-      "whyItDeservesSpot": "A textbook asymmetric entry: Astera Labs is compounding at triple-digit speed (Q3 rev +154% YoY to $585M; Q4 guided +173% YoY to $730M–$750M) with 72.3% gross margins and 30.6% GAAP operating margins, yet the stock plunged 57% from its June 2026 peak ($483+) on overblown fear over a single unlaunched product line (dedicated UALink switches). Meanwhile, its Scorpio X-Series PCIe 6.0 fabric switches, Aries retimers, Taurus cables, and Leo CXL controllers are ramping across every major GPU and custom ASIC rack.",
+      "whyItDeservesSpot": "A textbook asymmetric entry: Astera Labs is compounding at triple-digit speed (Q3 rev +154% YoY to $585M; Q4 guided +173% YoY to $730M\u2013$750M) with 72.3% gross margins and 30.6% GAAP operating margins, yet the stock plunged 57% from its June 2026 peak ($483+) on overblown fear over a single unlaunched product line (dedicated UALink switches). Meanwhile, its Scorpio X-Series PCIe 6.0 fabric switches, Aries retimers, Taurus cables, and Leo CXL controllers are ramping across every major GPU and custom ASIC rack.",
       "secularTailwind": "Exploding intra-rack bandwidth density across PCIe 6.0/7.0, CXL memory pooling, and heterogeneous scale-up AI cluster fabrics.",
       "moatDetails": "Deeply embedded COSMOS software telemetry + multi-protocol connectivity silicon (Aries, Taurus, Leo, Scorpio) co-validated inside hyperscaler reference racks years ahead of deployment.",
       "competitionLandscape": "Faces Broadcom and Marvell in scale-up switching and retimers, plus protocol evolution risk (Ethernet vs. UALink), but Astera's pure-play execution speed and multi-vendor neutrality (serving NVIDIA, AMD, and custom ASIC racks alike) protect rapid dollar-content-per-rack growth.",
@@ -650,11 +650,11 @@
         "verdict": "HEIGHTENED",
         "headline": "Q3 rev +154% YoY to $584.9M; Q4 guided +173% to $740M midpoint as Scorpio switches become #1 product line.",
         "keyMetrics": [
-          "Q3 2026 revenue $584.9M (+154% YoY, +49% QoQ); Q4 guided $730M–$750M",
+          "Q3 2026 revenue $584.9M (+154% YoY, +49% QoQ); Q4 guided $730M\u2013$750M",
           "GAAP net income $182.9M ($0.99/sh), GAAP operating margin expanded to 30.6%",
           "Balance sheet fortress: $1.38B cash; 9 Elite-50 Paper Trail funds in Cluster Accumulation"
         ],
-        "guidanceShift": "Strongly Raised — Scorpio X-Series 320-lane fabric switches ramping faster than modeled.",
+        "guidanceShift": "Strongly Raised \u2014 Scorpio X-Series 320-lane fabric switches ramping faster than modeled.",
         "thesisBreakers": [
           "Gross margin slipping sustainably below 68% due to switch pricing pressure",
           "Loss of Scorpio PCIe 6.0 switch slots at top-2 hyperscalers",
@@ -714,7 +714,7 @@
         "analystConsensus": "Buy"
       },
       "oneLiner": "SaaSpocalypse-proof AI operating system capturing proprietary real-world telemetry across 40%+ of global physical GDP.",
-      "whyItDeservesSpot": "While seat-based application SaaS unraveled in 2026 as AI agents compressed headcount licenses, Samsara thrives because its revenue is anchored to physical assets—trucks, construction fleets, cold-chain trailers, and field equipment. Capturing trillions of proprietary edge-video and sensor data points, Samsara sells measurable safety/insurance/fuel ROI with ~30% compounding growth, positive GAAP operating margins, and a vast multi-product international runway.",
+      "whyItDeservesSpot": "While seat-based application SaaS unraveled in 2026 as AI agents compressed headcount licenses, Samsara thrives because its revenue is anchored to physical assets\u2014trucks, construction fleets, cold-chain trailers, and field equipment. Capturing trillions of proprietary edge-video and sensor data points, Samsara sells measurable safety/insurance/fuel ROI with ~30% compounding growth, positive GAAP operating margins, and a vast multi-product international runway.",
       "secularTailwind": "Digitization and AI automation of physical industries (logistics, construction, utilities, field services) representing >40% of global GDP.",
       "moatDetails": "Closed-loop hardware-plus-cloud platform with proprietary real-world computer vision dataset (>10T+ data points/yr), deep ERP/insurance integrations, and >115% net retention across $100K+ enterprise fleets.",
       "competitionLandscape": "Fragmented legacy telematics rivals (Geotab, Verizon Connect, Motive) lack Samsara's unified multi-product cloud architecture, AI safety model accuracy, and enterprise scale.",
@@ -724,7 +724,7 @@
         "role": "Co-Founder & CEO",
         "tenureYears": 11,
         "founderLed": true,
-        "trackRecord": "Serial category builder with co-founder John Bicket—previously founded Meraki (cloud-managed networking) and sold it to Cisco for $1.2B before repeating the playbook for physical operations."
+        "trackRecord": "Serial category builder with co-founder John Bicket\u2014previously founded Meraki (cloud-managed networking) and sold it to Cisco for $1.2B before repeating the playbook for physical operations."
       },
       "earningsAudit": {
         "quarterReported": "Q3 FY27",
@@ -736,7 +736,7 @@
           "Inflected to positive 3.4% GAAP operating margin and 13.0% FCF margin",
           "Emerging products (asset tags, AI workflows, maintenance) growing >50% YoY"
         ],
-        "guidanceShift": "Raised — strong net-new ARR momentum in public sector, construction, and European fleets.",
+        "guidanceShift": "Raised \u2014 strong net-new ARR momentum in public sector, construction, and European fleets.",
         "thesisBreakers": [
           "ARR growth decelerating below 20% while trading >10x forward sales",
           "Hardware gross margin erosion or supply-chain tariff squeeze compressing blended GM below 72%",
@@ -750,7 +750,7 @@
         "signalVerdict": "Cluster Accumulation",
         "tradeDeskScore": null
       },
-      "quarterChangeNote": "Adjusted ▼ -1 rank (#8 → #9) and weight -1% to 7% to fund Astera Labs entry; conviction edged +1 to 86 on durable ~30% growth and GAAP profit inflection."
+      "quarterChangeNote": "Adjusted \u25bc -1 rank (#8 \u2192 #9) and weight -1% to 7% to fund Astera Labs entry; conviction edged +1 to 86 on durable ~30% growth and GAAP profit inflection."
     },
     {
       "rank": 10,
@@ -795,8 +795,8 @@
         "analyst12mTarget": 92,
         "analystConsensus": "Buy"
       },
-      "oneLiner": "The only proven vertically integrated public SpaceX alternative—$3.57B record backlog (+52% QoQ) at <2% of SpaceX's $2.1T valuation.",
-      "whyItDeservesSpot": "With SpaceX (SPCX) trading at $2.1 trillion following its June 2026 IPO, sovereign governments and commercial constellation operators desperately need a second reliable Western end-to-end launch + satellite prime. Rocket Lab is that company—at just $35.8B (<2% of SpaceX) after a 62% pullback from its $150 peak. In Q3 2026, revenue surged +73% YoY to $268M, signed backlog exploded +52% QoQ to $3.57B (including >$515M in Neutron contracts), and GAAP operating cash flow turned positive.",
+      "oneLiner": "The only proven vertically integrated public SpaceX alternative\u2014$3.57B record backlog (+52% QoQ) at <2% of SpaceX's $2.1T valuation.",
+      "whyItDeservesSpot": "With SpaceX (SPCX) trading at $2.1 trillion following its June 2026 IPO, sovereign governments and commercial constellation operators desperately need a second reliable Western end-to-end launch + satellite prime. Rocket Lab is that company\u2014at just $35.8B (<2% of SpaceX) after a 62% pullback from its $150 peak. In Q3 2026, revenue surged +73% YoY to $268M, signed backlog exploded +52% QoQ to $3.57B (including >$515M in Neutron contracts), and GAAP operating cash flow turned positive.",
       "secularTailwind": "Orbital defense constellations, direct-to-device satellite broadband, space-based sensing, and reusable medium-lift launch scarcity.",
       "moatDetails": "Extreme physics & regulatory barrier: #2 most frequently launched U.S. rocket (Electron), vertically integrated Space Systems prime (satellites, solar, reaction wheels, flight software = 80% of revenue), and Neutron reusable medium-lift vehicle.",
       "competitionLandscape": "SpaceX dominates heavy lift, while legacy primes (ULA, Ariane) suffer cost/cadence bloat and startups lack orbital heritage. Rocket Lab is the sole battle-tested public duopoly contender.",
@@ -818,7 +818,7 @@
           "Backlog jumped $1.2B (+52% sequentially) to $3.57B with >$515M new Neutron bookings",
           "Achieved positive GAAP operating cash flow; trading 62% below $150.23 52-week high"
         ],
-        "guidanceShift": "Mixed-Positive — Neutron maiden flight shifted into 2027 (driving stock pullback), but customer pricing & bookings accelerated sharply.",
+        "guidanceShift": "Mixed-Positive \u2014 Neutron maiden flight shifted into 2027 (driving stock pullback), but customer pricing & bookings accelerated sharply.",
         "thesisBreakers": [
           "Catastrophic Neutron maiden flight failure causing >18-month program delay and contract cancellations",
           "Space Systems gross margins regressing below 25% on fixed-price defense execution overruns",
@@ -845,8 +845,8 @@
       "marketCapB": 480.7,
       "convictionScore": 85,
       "estBaseUpsidePct": 88,
-      "promotionTrigger": "High-NA EUV order bookings inflection >€6B/qtr or pullback below $1,150.",
-      "whyOnBench": "100% literal physics monopoly in EUV/High-NA lithography, but near-term China export legislation (MATCH Act) and 15.6% TTM rev growth keep 3–5Y upside slightly below TSM/NVDA.",
+      "promotionTrigger": "High-NA EUV order bookings inflection >\u20ac6B/qtr or pullback below $1,150.",
+      "whyOnBench": "100% literal physics monopoly in EUV/High-NA lithography, but near-term China export legislation (MATCH Act) and 15.6% TTM rev growth keep 3\u20135Y upside slightly below TSM/NVDA.",
       "paperTrailElite50": 14
     },
     {
@@ -859,7 +859,7 @@
       "convictionScore": 84,
       "estBaseUpsidePct": 72,
       "promotionTrigger": "Valuation compression below 32x forward sales while maintaining >50% US Commercial growth.",
-      "whyOnBench": "Extraordinary operational execution (Q3 rev +96% YoY, 55.6% FCF margin, Rule of 40 at 142.7), but $435B market cap at ~60x sales limits 3–5Y multiple expansion.",
+      "whyOnBench": "Extraordinary operational execution (Q3 rev +96% YoY, 55.6% FCF margin, Rule of 40 at 142.7), but $435B market cap at ~60x sales limits 3\u20135Y multiple expansion.",
       "paperTrailElite50": 14
     },
     {
@@ -885,7 +885,7 @@
       "convictionScore": 81,
       "estBaseUpsidePct": 68,
       "promotionTrigger": "Valuation reset below $200 or Charlotte AI autonomous SOC re-accelerating ARR >32%.",
-      "whyOnBench": "Rotated from #9 in Q3 2026: still elite cybersecurity consolidator (+25.9% rev, 31.3% FCF margin), but $242B market cap and Paper Trail Consensus Exit/Trim narrowed 3–5Y upside.",
+      "whyOnBench": "Rotated from #9 in Q3 2026: still elite cybersecurity consolidator (+25.9% rev, 31.3% FCF margin), but $242B market cap and Paper Trail Consensus Exit/Trim narrowed 3\u20135Y upside.",
       "paperTrailElite50": 13
     },
     {
