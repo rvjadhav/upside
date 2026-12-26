@@ -22,8 +22,7 @@ npm test
 npm run dev
 ```
 
-## Quarterly Refresh Workflow
+## Automated Refresh & Quarterly Workflow
 
-1. **Mid-quarter live price & Paper Trail 13F sync**: `python3 pipeline/refresh_market_data.py`
-2. **Post-earnings quarterly audit**: Add `public/data/quarters/<YYYY-QN>.json`, update `manifest.json`, validate via `python3 pipeline/validate_snapshots.py --pr-summary`, and open a Pull Request for review.
-3. Merging to `main` automatically validates, tests, builds, and deploys to GitHub Pages.
+1. **Weekly Market & Paper Trail 13F Auto-Sync (GitHub Actions Cron)**: Runs every **Saturday at `08:00 UTC`** (after Paper Trail's `06:15 UTC` refresh), runs `python3 pipeline/refresh_market_data.py`, validates snapshots, commits directly to `main`, and deploys to GitHub Pages.
+2. **Post-Earnings Quarterly Audit (`Mar 1 / Jun 1 / Sep 1 / Dec 1`)**: Audits all 10 holdings + 5 Watchlist contenders against earnings call transcripts, SEC filings, and Thesis-Breaker rules, adds `public/data/quarters/<YYYY-QN>.json`, updates `manifest.json`, validates via `python3 pipeline/validate_snapshots.py --pr-summary`, and pushes directly to `main` to auto-deploy GitHub Pages.

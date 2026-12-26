@@ -7,7 +7,7 @@ export function QuarterlyStrategyView() {
         <div>
           <h2 className="section-title">Dynamic Quarterly Update Strategy</h2>
           <p className="section-sub">
-            A 3-layer, auditable architecture designed so live valuation math stays fresh automatically while quarterly conviction changes are grounded in earnings call reviews and approved via GitHub Pull Request.
+            A 3-layer autonomous architecture where weekly GitHub Actions crons keep prices and Paper Trail 13F signals live while quarterly post-earnings reviews publish directly to <code className="font-mono">main</code> and auto-deploy to GitHub Pages.
           </p>
         </div>
       </div>
@@ -25,7 +25,7 @@ export function QuarterlyStrategyView() {
           <p className="drawer-prose" style={{ fontSize: '0.85rem' }}>
             Every quarter is stored as a permanent, versioned JSON file under{' '}
             <code className="font-mono">public/data/quarters/YYYY-QN.json</code> indexed by{' '}
-            <code className="font-mono">manifest.json</code>. Nothing is overwritten—so the dashboard can compute exact quarter-over-quarter rank moves, weight turnover, conviction deltas, target revisions, entries, and exits for any historical period.
+            <code className="font-mono">manifest.json</code>. Nothing is overwritten—so the dashboard computes exact quarter-over-quarter rank moves, weight turnover, conviction deltas, target revisions, entries, and exits for any historical period.
           </p>
           <ul className="audit-list">
             <li>Schema-validated: exactly 10 ranked picks, weights strictly sum to 100%</li>
@@ -36,37 +36,38 @@ export function QuarterlyStrategyView() {
 
         <article className="strategy-card">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <span className="strategy-step-num">Layer 02 · Automated Sync</span>
+            <span className="strategy-step-num">Layer 02 · Weekly Cron</span>
             <RefreshCw size={18} color="var(--accent-emerald)" />
           </div>
           <h3 className="font-serif" style={{ fontSize: '1.28rem', fontWeight: 500 }}>
             Weekly Live Market &amp; Paper Trail Sync
           </h3>
           <p className="drawer-prose" style={{ fontSize: '0.85rem' }}>
-            Between earnings seasons, <code className="font-mono">pipeline/refresh_market_data.py</code> runs via GitHub Actions every weekend (or on-demand) to update live share prices, market caps, 52-week drawdowns, recalculated 3–5Y upside %, implied CAGR, and Paper Trail Elite-50 13F signals—without touching qualitative ranks or theses.
+            Every Saturday at <code className="font-mono">08:00 UTC</code> (1h45m after Paper Trail&apos;s full refresh), GitHub Actions runs{' '}
+            <code className="font-mono">pipeline/refresh_market_data.py</code> to refresh live share prices, market caps, 52-week drawdowns, upside %, and Elite-50 13F signals across both the Top 10 and Watchlist—committing directly to <code className="font-mono">main</code> and deploying.
           </p>
           <ul className="audit-list">
-            <li>Syncs directly from <code className="font-mono">rvjadhav/paper-trail</code> data-snapshot &amp; Yahoo Finance</li>
-            <li>Keeps upside &amp; valuation asymmetry live as prices move mid-quarter</li>
-            <li>Auto-validates JSON schema before committing &amp; rebuilding Pages</li>
+            <li>Syncs directly from <code className="font-mono">rvjadhav/paper-trail</code> data-snapshot</li>
+            <li>Never mutates qualitative ranks, weights, or earnings call theses</li>
+            <li>Auto-validates JSON schema, runs tests, commits, and deploys Pages</li>
           </ul>
         </article>
 
         <article className="strategy-card">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <span className="strategy-step-num">Layer 03 · Earnings Review</span>
+            <span className="strategy-step-num">Layer 03 · Quarterly Audit</span>
             <GitPullRequest size={18} color="var(--accent-cobalt)" />
           </div>
           <h3 className="font-serif" style={{ fontSize: '1.28rem', fontWeight: 500 }}>
-            Post-Earnings Conviction PR Workflow
+            Autonomous Post-Earnings Quarterly Refresh
           </h3>
           <p className="drawer-prose" style={{ fontSize: '0.85rem' }}>
-            After each quarterly earnings cycle closes (Mar 1, Jun 1, Sep 1, Dec 1), a scheduled AI Research Agent (or manual <code className="font-mono">workflow_dispatch</code>) audits all 10 holdings + 5 Watchlist contenders against their earnings transcripts, SEC 10-Q filings, and Thesis-Breaker rules—opening a GitHub PR with a structured diff table for your review &amp; one-click merge.
+            After each earnings window closes (<code className="font-mono">Mar 1 / Jun 1 / Sep 1 / Dec 1</code>), a scheduled quarterly research agent audits all 10 holdings + 5 Watchlist contenders against their earnings transcripts, SEC filings, and Thesis-Breaker rules—publishing a new immutable snapshot directly to <code className="font-mono">main</code>.
           </p>
           <ul className="audit-list">
-            <li>Human-in-the-loop gate: no black-box ranking swaps without PR approval</li>
-            <li>Enforces explicit "What Changed &amp; Why" narrative on every rank/weight delta</li>
-            <li>Merging PR triggers automatic build &amp; GitHub Pages deployment</li>
+            <li>Strict validation gate runs before every push to <code className="font-mono">main</code></li>
+            <li>Enforces explicit &ldquo;What Changed &amp; Why&rdquo; narrative on every move</li>
+            <li>Direct push to <code className="font-mono">main</code> automatically builds &amp; deploys GitHub Pages</li>
           </ul>
         </article>
       </div>
@@ -120,7 +121,7 @@ export function QuarterlyStrategyView() {
               <ShieldAlert size={17} color="var(--accent-crimson)" /> Automated Rotation &amp; Thesis-Breaker Gate
             </h3>
             <p className="drawer-prose" style={{ fontSize: '0.84rem' }}>
-              To prevent momentum chasing while protecting conviction, a stock is flagged for rotation out of the Top 10 only when one of three gates triggers:
+              To prevent momentum chasing while protecting conviction, a stock is rotated out of the Top 10 only when one of three gates triggers:
             </p>
             <ul className="audit-list risk">
               <li>
@@ -137,16 +138,16 @@ export function QuarterlyStrategyView() {
 
           <div>
             <div className="card-stat-label" style={{ marginBottom: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
-              <CheckCircle2 size={13} color="var(--accent-emerald)" /> Quarterly Release Cadence &amp; CLI Flow
+              <CheckCircle2 size={13} color="var(--accent-emerald)" /> Automated Sync &amp; Quarterly Release Cadence
             </div>
             <pre className="code-block">
-{`# 1. Sync live prices + Paper Trail 13F signals (weekly CI)
+{`# Weekly Cron (Sat 08:00 UTC) -> auto-sync & deploy
 python3 pipeline/refresh_market_data.py
 
-# 2. Validate new quarterly snapshot & emit PR diff table
+# Quarterly Audit (Mar 1 / Jun 1 / Sep 1 / Dec 1)
 python3 pipeline/validate_snapshots.py --pr-summary
 
-# 3. Merge PR -> GitHub Actions deploys to GitHub Pages`}
+# Direct push to main -> CI builds & deploys Pages`}
             </pre>
           </div>
         </div>

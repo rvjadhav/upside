@@ -1,4 +1,4 @@
-name: Validate, Build & Deploy Upside to GitHub Pages
+name: Validate, Sync & Deploy Upside to GitHub Pages
 
 on:
   push:
@@ -7,21 +7,24 @@ on:
   pull_request:
     branches:
       - main
+  schedule:
+    # Weekly Saturday 08:00 UTC (1h45m after Paper Trail's Saturday 06:15 UTC full refresh)
+    - cron: '0 8 * * 6'
   workflow_dispatch:
     inputs:
       sync_market_data:
-        description: 'Refresh live prices & Paper Trail 13F signals before building'
+        description: 'Refresh live prices & Paper Trail 13F signals and push to main'
         required: false
-        default: 'false'
+        default: 'true'
         type: boolean
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-and-sync
   cancel-in-progress: false
 
 jobs:
@@ -30,18 +33,33 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Optional Market & Paper Trail Sync
-        if: github.event_name == 'workflow_dispatch' && inputs.sync_market_data == true
+      - name: Sync live prices & Paper Trail 13F data (scheduled or manual)
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.sync_market_data == true)
         run: python3 pipeline/refresh_market_data.py
 
       - name: Validate Quarterly Snapshots
         run: python3 pipeline/validate_snapshots.py --pr-summary
+
+      - name: Commit & push synced data directly to main
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.sync_market_data == true)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/quarters/
+          if git diff --cached --quiet; then
+            echo "No market or 13F changes to commit."
+          else
+            git commit -m "chore(data): weekly live market & Paper Trail 13F sync [skip ci]"
+            git push origin HEAD:main
+          fi
 
       - name: Set up Node.js 22
         uses: actions/setup-node@v4
