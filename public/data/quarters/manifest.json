@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "latestQuarterId": "2026-Q4",
-  "lastMarketSyncUtc": "2026-12-26T14:44:42Z",
+  "lastMarketSyncUtc": "2027-01-02T15:11:10Z",
   "quarters": [
     {
       "quarterId": "2026-Q4",
       "label": "Q4 2026",
-      "asOfDate": "2026-12-26",
+      "asOfDate": "2027-01-02",
       "file": "2026-Q4.json",
       "summary": "Marvell rises to #6 on Lumentum acquisition & $22B FY28 outlook; Astera Labs enters at #8 on 57% pullback dislocation; CrowdStrike rotates to Watchlist.",
       "changesCount": 5

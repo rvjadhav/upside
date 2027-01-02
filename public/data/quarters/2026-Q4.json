@@ -1,7 +1,7 @@
 {
   "quarterId": "2026-Q4",
   "label": "Q4 2026",
-  "asOfDate": "2026-12-26",
+  "asOfDate": "2027-01-02",
   "horizonLabel": "2027\u20132031 (3\u20135 Year Horizon)",
   "macroThesisTitle": "From AI Training Buildout to Inference Scale, Custom Silicon & Physical World AI",
   "macroThesisSummary": "Entering 2027, global hyperscaler AI capex is crossing $1T+ annually while market volatility has created steep valuation dislocations across the highest-moat compounders. Over the next 3\u20135 years, value accrues to four structural bottlenecks: (1) full-stack compute & custom inference silicon, (2) sovereign foundry & silicon-to-systems EDA tollbooths, (3) high-speed rack/optical connectivity, and (4) AI-native distribution in consumer platforms, LatAm digital finance, physical industrial operations, and orbital infrastructure.",
@@ -21,7 +21,7 @@
       "pillar": "AI Silicon & Foundry",
       "tier": "Core Anchor",
       "subSector": "Full-Stack AI Compute & Physical AI",
-      "currentPrice": 141.83,
+      "currentPrice": 134.85,
       "marketCapB": 3012.2,
       "weightPct": 15,
       "convictionScore": 96,
@@ -38,7 +38,7 @@
         "priceToSales": 8.33,
         "priceToFcf": 20.3,
         "ruleOf40": 142.9,
-        "pctFrom52wHigh": -40.6,
+        "pctFrom52wHigh": -43.5,
         "high52w": 238.86
       },
       "growth": {
@@ -88,9 +88,9 @@
         ]
       },
       "paperTrail": {
-        "elite50Holders": 34,
+        "elite50Holders": 35,
         "totalHolders": 338,
-        "netEstFlowM": 5381.8,
+        "netEstFlowM": 5328.7,
         "signalVerdict": "Cluster Accumulation",
         "tradeDeskScore": 66.9
       },
@@ -103,7 +103,7 @@
       "pillar": "AI Silicon & Foundry",
       "tier": "Core Anchor",
       "subSector": "Custom AI ASICs (XPUs), Ethernet & Enterprise Cloud",
-      "currentPrice": 398.38,
+      "currentPrice": 386.85,
       "marketCapB": 1538.3,
       "weightPct": 14,
       "convictionScore": 95,
@@ -120,7 +120,7 @@
         "priceToSales": 14.44,
         "priceToFcf": 34.0,
         "ruleOf40": 109.2,
-        "pctFrom52wHigh": -16.8,
+        "pctFrom52wHigh": -19.2,
         "high52w": 479.05
       },
       "growth": {
@@ -185,7 +185,7 @@
       "pillar": "AI Silicon & Foundry",
       "tier": "Core Anchor",
       "subSector": "Frontier Logic Foundry & CoWoS Packaging",
-      "currentPrice": 348.11,
+      "currentPrice": 339.09,
       "marketCapB": 1681.8,
       "weightPct": 12,
       "convictionScore": 93,
@@ -202,7 +202,7 @@
         "priceToSales": 19.05,
         "priceToFcf": 63.3,
         "ruleOf40": 59.3,
-        "pctFrom52wHigh": -28.1,
+        "pctFrom52wHigh": -30.0,
         "high52w": 484.29
       },
       "growth": {
@@ -252,9 +252,9 @@
         ]
       },
       "paperTrail": {
-        "elite50Holders": 21,
-        "totalHolders": 257,
-        "netEstFlowM": -984.7,
+        "elite50Holders": 22,
+        "totalHolders": 259,
+        "netEstFlowM": -920.8,
         "signalVerdict": "Cluster Accumulation",
         "tradeDeskScore": null
       },
@@ -267,7 +267,7 @@
       "pillar": "Consumer & Emerging Ecosystems",
       "tier": "Core Anchor",
       "subSector": "Consumer AI Distribution, Business Agents & AR Wearables",
-      "currentPrice": 736.89,
+      "currentPrice": 703.13,
       "marketCapB": 1659.9,
       "weightPct": 11,
       "convictionScore": 91,
@@ -284,7 +284,7 @@
         "priceToSales": 6.87,
         "priceToFcf": 57.7,
         "ruleOf40": 52.2,
-        "pctFrom52wHigh": -5.2,
+        "pctFrom52wHigh": -9.5,
         "high52w": 777.0
       },
       "growth": {
@@ -335,8 +335,8 @@
       },
       "paperTrail": {
         "elite50Holders": 32,
-        "totalHolders": 338,
-        "netEstFlowM": 7198.0,
+        "totalHolders": 339,
+        "netEstFlowM": 7271.7,
         "signalVerdict": "Cluster Accumulation",
         "tradeDeskScore": 69.8
       },
@@ -349,7 +349,7 @@
       "pillar": "Consumer & Emerging Ecosystems",
       "tier": "Structural Monopoly",
       "subSector": "LatAm E-Commerce, Logistics, Fintech & Retail Media",
-      "currentPrice": 1529.8,
+      "currentPrice": 1478.85,
       "marketCapB": 72.0,
       "weightPct": 10,
       "convictionScore": 92,
@@ -366,7 +366,7 @@
         "priceToSales": 2.69,
         "priceToFcf": 5.9,
         "ruleOf40": 89.4,
-        "pctFrom52wHigh": -33.3,
+        "pctFrom52wHigh": -35.6,
         "high52w": 2295.0
       },
       "growth": {
@@ -431,7 +431,7 @@
       "pillar": "Custom & Optical Infra",
       "tier": "Structural Monopoly",
       "subSector": "Custom AI Silicon, Optical Photonics & Scale-Up Ethernet",
-      "currentPrice": 160.61,
+      "currentPrice": 155.54,
       "marketCapB": 127.5,
       "weightPct": 9,
       "convictionScore": 91,
@@ -448,7 +448,7 @@
         "priceToSales": 12.11,
         "priceToFcf": 70.4,
         "ruleOf40": 52.3,
-        "pctFrom52wHigh": -49.2,
+        "pctFrom52wHigh": -50.8,
         "high52w": 316.28
       },
       "growth": {
@@ -498,7 +498,7 @@
         ]
       },
       "paperTrail": {
-        "elite50Holders": 15,
+        "elite50Holders": 14,
         "totalHolders": 115,
         "netEstFlowM": 294.1,
         "signalVerdict": "Cluster Accumulation",
@@ -513,7 +513,7 @@
       "pillar": "AI Silicon & Foundry",
       "tier": "Structural Monopoly",
       "subSector": "Silicon-to-Systems EDA & Ansys Physics Simulation",
-      "currentPrice": 425.73,
+      "currentPrice": 405.27,
       "marketCapB": 84.7,
       "weightPct": 8,
       "convictionScore": 89,
@@ -530,7 +530,7 @@
         "priceToSales": 8.67,
         "priceToFcf": 27.9,
         "ruleOf40": 69.7,
-        "pctFrom52wHigh": -20.4,
+        "pctFrom52wHigh": -24.2,
         "high52w": 534.56
       },
       "growth": {
@@ -595,7 +595,7 @@
       "pillar": "Custom & Optical Infra",
       "tier": "Asymmetric Multi-Bagger",
       "subSector": "AI Rack Connectivity, Retimers & Scorpio Fabric Switches",
-      "currentPrice": 207.05,
+      "currentPrice": 193.04,
       "marketCapB": 31.3,
       "weightPct": 7,
       "convictionScore": 87,
@@ -612,7 +612,7 @@
         "priceToSales": 20.12,
         "priceToFcf": 91.0,
         "ruleOf40": 137.3,
-        "pctFrom52wHigh": -57.1,
+        "pctFrom52wHigh": -60.0,
         "high52w": 483.02
       },
       "growth": {
@@ -677,7 +677,7 @@
       "pillar": "Physical AI & Orbital",
       "tier": "Asymmetric Multi-Bagger",
       "subSector": "AI Operating System for Physical Operations & Fleets",
-      "currentPrice": 43.14,
+      "currentPrice": 44.67,
       "marketCapB": 24.0,
       "weightPct": 7,
       "convictionScore": 86,
@@ -694,7 +694,7 @@
         "priceToSales": 12.16,
         "priceToFcf": 93.5,
         "ruleOf40": 38.4,
-        "pctFrom52wHigh": -4.0,
+        "pctFrom52wHigh": -0.6,
         "high52w": 44.92
       },
       "growth": {
@@ -759,7 +759,7 @@
       "pillar": "Physical AI & Orbital",
       "tier": "Asymmetric Multi-Bagger",
       "subSector": "Vertically Integrated Orbital Launch & Space Systems",
-      "currentPrice": 56.44,
+      "currentPrice": 51.95,
       "marketCapB": 35.8,
       "weightPct": 7,
       "convictionScore": 86,
@@ -776,7 +776,7 @@
         "priceToSales": 40.56,
         "priceToFcf": null,
         "ruleOf40": 26.3,
-        "pctFrom52wHigh": -62.4,
+        "pctFrom52wHigh": -65.4,
         "high52w": 150.23
       },
       "growth": {
@@ -841,7 +841,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "pillar": "AI Silicon & Foundry",
-      "currentPrice": 1344.54,
+      "currentPrice": 1354.29,
       "marketCapB": 480.7,
       "convictionScore": 85,
       "estBaseUpsidePct": 88,
@@ -854,20 +854,20 @@
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc.",
       "pillar": "Consumer & Emerging Ecosystems",
-      "currentPrice": 208.16,
+      "currentPrice": 210.54,
       "marketCapB": 435.4,
       "convictionScore": 84,
       "estBaseUpsidePct": 72,
       "promotionTrigger": "Valuation compression below 32x forward sales while maintaining >50% US Commercial growth.",
       "whyOnBench": "Extraordinary operational execution (Q3 rev +96% YoY, 55.6% FCF margin, Rule of 40 at 142.7), but $435B market cap at ~60x sales limits 3\u20135Y multiple expansion.",
-      "paperTrailElite50": 14
+      "paperTrailElite50": 15
     },
     {
       "rank": 13,
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "pillar": "Consumer & Emerging Ecosystems",
-      "currentPrice": 292.91,
+      "currentPrice": 281.25,
       "marketCapB": 3342.7,
       "convictionScore": 83,
       "estBaseUpsidePct": 78,
@@ -880,20 +880,20 @@
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings, Inc.",
       "pillar": "Consumer & Emerging Ecosystems",
-      "currentPrice": 259.64,
+      "currentPrice": 269.57,
       "marketCapB": 241.9,
       "convictionScore": 81,
       "estBaseUpsidePct": 68,
       "promotionTrigger": "Valuation reset below $200 or Charlotte AI autonomous SOC re-accelerating ARR >32%.",
       "whyOnBench": "Rotated from #9 in Q3 2026: still elite cybersecurity consolidator (+25.9% rev, 31.3% FCF margin), but $242B market cap and Paper Trail Consensus Exit/Trim narrowed 3\u20135Y upside.",
-      "paperTrailElite50": 13
+      "paperTrailElite50": 14
     },
     {
       "rank": 15,
       "ticker": "NBIS",
       "name": "Nebius Group N.V.",
       "pillar": "Custom & Optical Infra",
-      "currentPrice": 95.17,
+      "currentPrice": 85.94,
       "marketCapB": 26.4,
       "convictionScore": 79,
       "estBaseUpsidePct": 185,
